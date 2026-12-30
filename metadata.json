@@ -1,0 +1,8 @@
+{
+  "name": "Omnity ",
+  "description": "An AI app app helps improving you",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
